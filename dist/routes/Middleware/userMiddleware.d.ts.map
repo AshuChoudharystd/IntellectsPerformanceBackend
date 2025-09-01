@@ -1,0 +1,1 @@
+{"version":3,"file":"userMiddleware.d.ts","sourceRoot":"","sources":["../../../src/routes/Middleware/userMiddleware.ts"],"names":[],"mappings":"AAAA,OAAgB,EAAE,KAAK,OAAO,EAAE,KAAK,QAAQ,EAAE,KAAK,YAAY,EAAE,MAAM,SAAS,CAAC;AAOlF,UAAU,oBAAqB,SAAQ,OAAO;IAC5C,IAAI,CAAC,EAAE,GAAG,CAAC;CACZ;AAED,eAAO,MAAM,iBAAiB,GAAI,KAAK,oBAAoB,EAAE,KAAK,QAAQ,EAAE,MAAM,YAAY,SA+B7F,CAAC"}

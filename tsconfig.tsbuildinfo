@@ -1,0 +1,1 @@
+{"root":["./src/db.ts","./src/index.ts","./src/models/performancemodel.ts","./src/models/usermodel.ts","./src/routes/index.ts","./src/routes/middleware/usermiddleware.ts","./src/routes/performanceroute/performancerouter.ts","./src/routes/userroute/userrouter.ts"],"version":"5.9.2"}
